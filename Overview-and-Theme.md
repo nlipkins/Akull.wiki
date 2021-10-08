@@ -1,1 +1,5 @@
 **Akull** is a 3D multiplayer map that models an ancient underground community, a community torn apart by crime and tyranny. As the problems frew, the people dispersed. Only four people remained, wanting to claim Akull for themself. No one is allowed in. Anyone that steps foot within the walls of Akull face the danger of one of its four occupants. Some outsiders of the community say that those who stay within Akull "seem to have ice where their blood must have flown." That's how much the time changed them. It's only a matter of time before it is deserted forever.
+
+The process of creating Akull revolved around the desired playstyle of those who chose Akull. We want it to be fast-paced, actually feeling like they're fighting for their survival. One of the goals is to actually feel connected to the lore. We want every player within the game to have a similar experience to those who are fighting until the end of their days. For this reason the level is a small, but not as compacted as you may think. There's space enough to breathe, but not enough space where your awareness should lack.
+
+In the best words, may the most competitive and decisive player win.
