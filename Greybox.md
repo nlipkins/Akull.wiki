@@ -9,3 +9,5 @@ Below is a screenshot of the middle of the main floor, which includes stairs to 
 ![Akull - Greybox of the Middle Area](https://dm2304files.storage.live.com/y4m-gcjWkX-clxPnIFo94owDWQj9a12FEPiKeLIYKpY0BOUxxCpAzbntVqGU_s5tbzzO_gx3NQGn-oi9OtKPi9kCy_fvyBh_kf-38kLsk3TtNWH_86cfVO54qmoK1iyoDtj0mf-QT9BDS2mc-fWcZ8CBAf936yvqkXo6b8VfFaL6M_9a2FPDM8CWCG0oCrhRqoW?width=1920&height=1001&cropmode=none)
 
 Below is a video, going further in-depth about this process. Click the image for access.
+
+[![YouTube thumbnail](https://dm2304files.storage.live.com/y4mseU-2ck3RrAku5huobVCZWgyFXoQsJnxXA7s9XKfx-hikflxDscBSkHGAvXhQpSXhpv7tmlR5WxyAUEKX11Emva0DfrY5JFiuJirSpXrWwU_EvSE6asYlnRz8abrNCMZ0YaacQfXRSGSe70H6AGQTvJUGQhS2zWjCTmVzJ00-1EVYwWBoiorlSH_ieKmvS64?width=1264&height=1025&cropmode=none](https://www.youtube.com/watch?v=CvCnhaT9ASg)
