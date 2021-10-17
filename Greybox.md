@@ -10,4 +10,4 @@ Below is a screenshot of the middle of the main floor, which includes stairs to 
 
 Below is a video, going further in-depth about this process. Click the image for access.
 
-[![YouTube thumbnail](https://dm2304files.storage.live.com/y4mseU-2ck3RrAku5huobVCZWgyFXoQsJnxXA7s9XKfx-hikflxDscBSkHGAvXhQpSXhpv7tmlR5WxyAUEKX11Emva0DfrY5JFiuJirSpXrWwU_EvSE6asYlnRz8abrNCMZ0YaacQfXRSGSe70H6AGQTvJUGQhS2zWjCTmVzJ00-1EVYwWBoiorlSH_ieKmvS64?width=1264&height=1025&cropmode=none](https://www.youtube.com/watch?v=CvCnhaT9ASg)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=CvCnhaT9ASg)](https://www.youtube.com/watch?v=CvCnhaT9ASg)
