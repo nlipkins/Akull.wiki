@@ -6,6 +6,6 @@ Below is a picture of the main floor. As I went to create this model, I realize 
 
 Below is a screenshot of the middle of the main floor, which includes stairs to the top floors. If you look closely, both sides have an opening which allows you to enter the specific area. Like mentioned before, I want the player to feel as if they're almost able to "float like air" as they flow through the map. The distance between those openings is small enough to where the player can jump from area to area, while still keeping their momentum. That's the idea of the map, non-stop action throughout the map.
 
-![Akull - Greybox of the Middle Area] (https://dm2304files.storage.live.com/y4m-gcjWkX-clxPnIFo94owDWQj9a12FEPiKeLIYKpY0BOUxxCpAzbntVqGU_s5tbzzO_gx3NQGn-oi9OtKPi9kCy_fvyBh_kf-38kLsk3TtNWH_86cfVO54qmoK1iyoDtj0mf-QT9BDS2mc-fWcZ8CBAf936yvqkXo6b8VfFaL6M_9a2FPDM8CWCG0oCrhRqoW?width=1920&height=1001&cropmode=none)
+![Akull - Greybox of the Middle Area](https://dm2304files.storage.live.com/y4m-gcjWkX-clxPnIFo94owDWQj9a12FEPiKeLIYKpY0BOUxxCpAzbntVqGU_s5tbzzO_gx3NQGn-oi9OtKPi9kCy_fvyBh_kf-38kLsk3TtNWH_86cfVO54qmoK1iyoDtj0mf-QT9BDS2mc-fWcZ8CBAf936yvqkXo6b8VfFaL6M_9a2FPDM8CWCG0oCrhRqoW?width=1920&height=1001&cropmode=none)
 
 Below is a video, going further in-depth about this process. Click the image for access.
