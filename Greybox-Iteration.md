@@ -1,1 +1,1 @@
-This is the Greybox Iteration Wiki
+So there weren't tons of things that were changed comparing the current version to the first version. Besides some small things and edits, two huge things that were edited was the stairs and the hallways. According to the feedback, the desired playstyle I wanted was achieved. The map delivers fast gameplay and constant action throughout the map. One of the main errors noted within the feedback was the hallways. 
