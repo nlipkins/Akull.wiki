@@ -6,3 +6,6 @@ Another takeaway from the Playtest 2 data that I took into account was the hallw
 
 Another takeaway I need to give comparing Playtest 1 and Playtest 2 data is that it's overall rating went down. Refer to the image below:
 
+![Akull Data Visualization](https://dm2304files.storage.live.com/y4mVGs-i8HQrsBxltXbyNGTXB37WqizEqdSGxnCmFh52hyHy63KcCzjZ8HMsqq60tZMWswZEMyHy1ckghaOmxVDZ0DY72VR337fsi9EdXrrNGwHtR4iq7GvR4ZBGwPVrgaLJrnugOYlxYq4cb8MYmTfn2A_1bsx3Tqob0wnqwhtx2z9jpEJqN7Ld7L8AQxJUWsQ?width=1653&height=993&cropmode=none)
+
+This is due to two factors. Number one is that the first playtest didn't not involve combat. It was players in the game solo just experiencing the overall structure of the map versus in the second playtest that involved actual contact between players. Number two was the stairs issue mentioned before.
