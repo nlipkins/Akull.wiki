@@ -1,1 +1,1 @@
-This is the final map walkthrough wiki.
+The map has now been finished and ready for deployment! 
